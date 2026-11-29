@@ -2668,6 +2668,27 @@
     "added_at": "2026-11-28"
   },
   {
+    "id": "8b15c78c-fe17-461a-ab87-289efa5ae9af",
+    "title": "Life beyond earth: microbial survival and immune health in space",
+    "authors": "Tommaso Zaccaria",
+    "year": 2026,
+    "url": "https://doi.org/10.54195/9789465152288",
+    "keywords": [
+      "space microbiology",
+      "microbial survival in space",
+      "space radiation",
+      "planetary contamination",
+      "immune response to infection",
+      "regolith simulants",
+      "yeast gene regulation",
+      "extreme conditions"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-11-29"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
