@@ -2689,6 +2689,30 @@
     "added_at": "2026-11-29"
   },
   {
+    "id": "8b6f10fe-e0ca-4e10-8941-7d2d056289b8",
+    "title": "Heat-Resistant\nChitosan-Based Adhesive for Lunar Mare\nSimulant Brick-to-Fabric Adhesion",
+    "authors": "Anastasia B. Contreras, Margaret J. Karim, Sarah G. Fisher et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1021/acsearthspacechem.6c00273",
+    "keywords": [],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-11-30"
+  },
+  {
+    "id": "e08e406d-8182-4a86-8c84-7be93b514c8e",
+    "title": "Developing and Characterizing a New‐generation Regolith Simulant “IGCAS‐AST01” for the Tianwen‐2 Target Asteroid (469219) Kamoʻoalewa",
+    "authors": "Peng-Fei Zhang, Zi-Chen Wei, T. Hiroi et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1029/2026JE009859",
+    "keywords": [],
+    "simulants": [],
+    "category": "asteroid",
+    "source": "auto-fetch",
+    "added_at": "2026-11-30"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
