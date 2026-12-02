@@ -2713,6 +2713,46 @@
     "added_at": "2026-11-30"
   },
   {
+    "id": "78787f0c-43dd-46dc-bc32-9ad624a090ff",
+    "title": "STRUCTURE-PROPERTY RELATIONSHIPS OF ALKALI-ACTIVATED GEOPOLYMER MATERIALS FOR SUSTAINABLE CONSTRUCTION APPLICATIONS",
+    "authors": "Thaddeus Michael Egnaczyk",
+    "year": 2026,
+    "url": "https://udspace.udel.edu/handle/19716/37671",
+    "keywords": [
+      "alkali-activated materials",
+      "geopolymer",
+      "structure-property relationships",
+      "reaction kinetics",
+      "extent of reaction",
+      "metakaolin",
+      "fly ash",
+      "slag",
+      "colloidal gels",
+      "compressive strength",
+      "CO2 emission reduction",
+      "sustainable construction materials"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-02"
+  },
+  {
+    "id": "bfed0191-d2f4-4382-b681-66b80c0da9cf",
+    "title": "Radiation Shielding Capabilities of Sintered Martian Regolith for ISRU and ISFR Applications",
+    "authors": "Mariano Casu, Muhammad Waqas, Zehra Güzel et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.cherd.2026.11.074",
+    "keywords": [],
+    "simulants": [
+      "MGS-1",
+      "JEZ-1"
+    ],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-02"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
