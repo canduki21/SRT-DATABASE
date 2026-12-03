@@ -2753,6 +2753,26 @@
     "added_at": "2026-12-02"
   },
   {
+    "id": "006d11a5-7af8-47cb-b30b-1a2d9548ac91",
+    "title": "Lunar Cryogenic Excavation Reinforcement (LCER): Selective Ice–Regolith Stabilization for Lunar Utility Conduits, Shafts, and Subsurface Tunnels",
+    "authors": "SAMUEL JAGGARD",
+    "year": 2026,
+    "url": "https://doi.org/10.5281/zenodo.23581943",
+    "keywords": [
+      "lunar regolith",
+      "underground infrastructure",
+      "shafts",
+      "water delivery",
+      "thermal screening",
+      "stress screening",
+      "lunar resource utilization"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-03"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
