@@ -2773,6 +2773,108 @@
     "added_at": "2026-12-03"
   },
   {
+    "id": "38841f19-479b-4de8-839c-ff490d5886f8",
+    "title": "Lunar Cryogenic Encapsulation Architecture (LCEA): Selective Ice–Regolith Reinforcement for Buried Lunar Habitats",
+    "authors": "SAMUEL JAGGARD",
+    "year": 2026,
+    "url": "https://doi.org/10.5281/zenodo.23577913",
+    "keywords": [
+      "lunar habitats",
+      "ground reinforcement",
+      "lunar regolith",
+      "thermal insulation",
+      "water inventory",
+      "radiation shielding",
+      "lunar architecture"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-04"
+  },
+  {
+    "id": "607b7eb0-1b2a-4f62-ad50-58af6ce8f9d1",
+    "title": "Towards in situ de-risking of lunar granular materials handling: Design, manufacture, and initial testing and initial validation of a rotating drum breadboard suitable for vacuum conditions and eventual lunar gravity parabolic flight",
+    "authors": "Marko Pratnekar, Vivek Garg, Christopher Ogunlesi et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.5281/zenodo.20631669",
+    "keywords": [
+      "in-situ resource utilization",
+      "rotating drum",
+      "granular material handling",
+      "vacuum environment",
+      "breadboard design"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-04"
+  },
+  {
+    "id": "6ed9666a-d2f3-473f-a3d6-caf12b2257b6",
+    "title": "Appendix for Active Neutron Measurements of Layered Lunar Analog Targets",
+    "authors": "Deniz Ölçek",
+    "year": 2026,
+    "url": "https://doi.org/10.5281/zenodo.21979045",
+    "keywords": [
+      "lunar geochemistry",
+      "prompt gamma-ray spectroscopy",
+      "LaBr3 detector",
+      "layered targets"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-04"
+  },
+  {
+    "id": "d99280b2-ca68-4c44-85de-a55a35bdf666",
+    "title": "Microbes as Cosmic Kin – An Art-Science Project at the Speculative Edge of Astrobiology",
+    "authors": "Anna Steward, Sebastian V. Gfellner",
+    "year": 2026,
+    "url": "https://doi.org/10.5281/zenodo.20053103",
+    "keywords": [
+      "extremophiles",
+      "art-science collaboration",
+      "astrobiology",
+      "anthropocentrism",
+      "microbial survival",
+      "interspecies kinship",
+      "habitability"
+    ],
+    "simulants": [],
+    "category": "general",
+    "source": "auto-fetch",
+    "added_at": "2026-12-04"
+  },
+  {
+    "id": "2ddc3166-9bc2-410b-bdcf-f62d7ac5efb9",
+    "title": "Composition-property Relationships of Geopolymer Materials for Lunar In-Situ Resource Utilization and Sustainable Construction Applications",
+    "authors": "William Hartt",
+    "year": 2026,
+    "url": "https://udspace.udel.edu/handle/19716/37813",
+    "keywords": [
+      "geopolymer",
+      "composition-property relationships",
+      "lunar in-situ resource utilization",
+      "lunar regolith",
+      "alkali-activated materials",
+      "aluminosilicate precursors",
+      "machine learning prediction",
+      "sustainable construction materials",
+      "CO2 emission reduction",
+      "lunar construction",
+      "geopolymerization kinetics",
+      "mechanical properties"
+    ],
+    "simulants": [
+      "LHS-1"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-04"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -5301,6 +5403,25 @@
     "added_at": "2026-11-27"
   },
   {
+    "id": "11113794-7fa6-4b9c-83e0-fda99d07c5db",
+    "title": "A Lunar Robotic Construction System using Raw Regolith",
+    "authors": "Ketan Kumar Vasudeva",
+    "year": 2025,
+    "url": "https://hdl.handle.net/1807/155030",
+    "keywords": [
+      "lunar regolith",
+      "lunar construction",
+      "lunar base",
+      "radiation shielding",
+      "thermal protection",
+      "lunar robotics"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-04"
+  },
+  {
     "id": "2dca0802-01f9-4716-b82a-a6aab4ea4efb",
     "title": "Evaluation of a Laser-Dot Grid-Projection System for Lunar Lander Crater-Shape and Ejecta-Sheet Measurements",
     "authors": "Joshua M. Weisberger, P. Danehy, T. Fahringer et al.",
@@ -7485,6 +7606,21 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-11-27"
+  },
+  {
+    "id": "78f7058d-06fd-4b1f-b8c4-d761c02add8f",
+    "title": "D4.4 – Simulant Development Report",
+    "authors": "Paul Zabel",
+    "year": 2024,
+    "url": "https://doi.org/10.5281/zenodo.18176155",
+    "keywords": [
+      "lunar regolith simulant",
+      "lunar volatiles"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-04"
   },
   {
     "id": "f5d363e1-e4a2-43de-aa87-b57d94f97790",
