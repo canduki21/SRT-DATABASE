@@ -2875,6 +2875,52 @@
     "added_at": "2026-12-04"
   },
   {
+    "id": "fd02f70a-94c4-4049-99b1-1dfb263ed6e1",
+    "title": "New High Precision Measurements of Apollo Samples: 0.3–5 GHz Complex Refractive Indices",
+    "authors": "Payton Linton, Rebecca R. Ghent, P. W. Gorham et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1029/2026je009703",
+    "keywords": [
+      "Apollo samples",
+      "lunar regolith",
+      "complex refractive index",
+      "dielectric constant",
+      "magnetic permeability",
+      "loss tangent",
+      "radar propagation",
+      "radar absorption",
+      "resonant cavity",
+      "lunar radar sounding"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-07"
+  },
+  {
+    "id": "9b55f53f-7d7b-4fa3-977c-9c6b29c3afbd",
+    "title": "First synthesis of glasses from Martian regolith simulants",
+    "authors": "Mariana Sversut Gibin, Henrique dos Santos, Alef dos Santos et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.ceramint.2026.04.361",
+    "keywords": [
+      "Martian regolith simulant",
+      "glass-forming ability",
+      "melt quenching",
+      "in-situ resource utilization",
+      "silicate glass",
+      "glass composition",
+      "glass structure",
+      "optical properties",
+      "ultraviolet reflectance",
+      "infrared absorption"
+    ],
+    "simulants": [],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-07"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -5420,6 +5466,51 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-12-04"
+  },
+  {
+    "id": "814143d7-b485-41da-88e1-87ae864d9adc",
+    "title": "Robotic Arm Geomechanical Experiments and Analyses to Enable Lunar Science and Settlement",
+    "authors": "Jared M. Long-Fox, R. P. Mueller, E. A. Bell et al.",
+    "year": 2025,
+    "url": "https://doi.org/10.1029/2025ea004420",
+    "keywords": [
+      "robot manipulators",
+      "lunar regolith simulant",
+      "lunar highlands",
+      "geomechanical characterization",
+      "shear strength",
+      "angle of repose",
+      "force/torque sensor",
+      "relative density",
+      "lunar settlement",
+      "lunar infrastructure",
+      "planetary surface exploration",
+      "Artemis program"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-07"
+  },
+  {
+    "id": "36e78ef4-b92c-40da-9ab3-e7829c7efa87",
+    "title": "Review of Lunar Regolith Forming Technologies for In-Situ Manufacturing/Construction on the Lunar Surface",
+    "authors": "Rihan Zhang, Tongcai Wang, Gong Wang",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.amf.2025.200238",
+    "keywords": [
+      "lunar regolith",
+      "in-situ resource utilization",
+      "lunar construction",
+      "lunar base",
+      "binders",
+      "lunar infrastructure",
+      "lunar exploration"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-07"
   },
   {
     "id": "2dca0802-01f9-4716-b82a-a6aab4ea4efb",
