@@ -2921,6 +2921,66 @@
     "added_at": "2026-12-07"
   },
   {
+    "id": "447a3561-42ae-4711-88b0-99643a47d54f",
+    "title": "Cold Spray Deposition of Lunar Regolith Composite Powders Towards In-Space Electronics Manufacturing",
+    "authors": "Sazedur Rahman, S. Akin",
+    "year": 2026,
+    "url": "https://doi.org/10.1115/msec2026-182587",
+    "keywords": [],
+    "simulants": [
+      "LHS-1D"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-08"
+  },
+  {
+    "id": "f277d381-be1a-4673-8839-6b3ca7bd170b",
+    "title": "TLM-0 and TLH-0: Development of lunar maria and highlands simulants and their evaluation through figures of merit and multivariate analysis",
+    "authors": "Fernando Alberquilla, G. Gorla, K. Fernández-Cosials et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.apgeochem.2026.107163",
+    "keywords": [
+      "lunar regolith simulant",
+      "lunar maria",
+      "lunar highlands",
+      "figure of merit",
+      "Apollo samples",
+      "plagioclase",
+      "anorthosite",
+      "particle size distribution",
+      "magnetic susceptibility",
+      "mineralogy",
+      "geochemistry"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-08"
+  },
+  {
+    "id": "0c372ec6-8e8b-42f9-89ca-8dba57f45a5b",
+    "title": "Bacillus subtilis endospore integrity and viability on simulated Martian regolith in rotational UVC radiation exposures",
+    "authors": "Gregory M Davis, Jonathan Horner, Andrew R. Greenhill et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.lssr.2026.01.008",
+    "keywords": [
+      "Bacillus subtilis",
+      "endospore formation",
+      "Martian regolith simulant",
+      "panspermia",
+      "UV-C radiation",
+      "Jezero Crater",
+      "RecA",
+      "SOS response",
+      "DNA damage"
+    ],
+    "simulants": [],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-08"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -7712,6 +7772,25 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-12-04"
+  },
+  {
+    "id": "80c993cc-3837-49bc-a339-3093517805e2",
+    "title": "Research progress on the adaptability of lunar regolith simulant-based composites and lunar base construction methods",
+    "authors": "Bo Liu, Peng Sun, Wei Feng Yao et al.",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/j.ijmst.2024.09.005",
+    "keywords": [
+      "lunar regolith simulant",
+      "lunar base construction",
+      "in-situ resource utilization",
+      "strengthening and toughening mechanisms",
+      "molding technology",
+      "structural performance"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-08"
   },
   {
     "id": "f5d363e1-e4a2-43de-aa87-b57d94f97790",
