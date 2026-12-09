@@ -2981,6 +2981,24 @@
     "added_at": "2026-12-08"
   },
   {
+    "id": "7f47fa31-1b3c-4a25-927a-c6ec2c2091b0",
+    "title": "Emirates Lunar Simulant: A High-Fidelity Geochemical Lunar Simulant Derived from the Semail Ophiolite, United Arab Emirates",
+    "authors": "Vigneshwaran Krishnamoorthi, Dimitra Atri, Noora AlMarei et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.48550/arxiv.2612.09550",
+    "keywords": [
+      "lunar regolith simulant",
+      "Samail ophiolite",
+      "anorthosite",
+      "lunar in-situ resource utilization",
+      "thermal conductivity"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-09"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -9688,6 +9706,27 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-11-28"
+  },
+  {
+    "id": "b0cd53e8-92a5-47a7-87c9-f8cf8ee3fd34",
+    "title": "Composition-property relationships of BP-1 lunar regolith simulant geopolymers for in-situ resource utilization",
+    "authors": "Thaddeus M. Egnaczyk, William H. Hartt, Jennifer N. Mills et al.",
+    "year": 2023,
+    "url": "https://doi.org/10.1016/j.asr.2023.11.030",
+    "keywords": [
+      "lunar regolith simulant",
+      "geopolymer",
+      "in-situ resource utilization",
+      "composition-property relationships",
+      "compressive strength",
+      "secant modulus",
+      "lunar construction materials",
+      "lunar habitats"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-09"
   },
   {
     "id": "2c95e5b1-d58e-475e-88fb-8819c78df179",
