@@ -2999,6 +2999,30 @@
     "added_at": "2026-12-09"
   },
   {
+    "id": "7aa7014d-da74-4dde-bd2a-43ed31b2ac84",
+    "title": "LunarRF: A Terrain-Aware Propagation Engine and Pole-Wide 3GPP Surface Coverage Atlas of the Lunar South Pole",
+    "authors": "Christopher J. Santorelli, A. Wyglinski",
+    "year": 2026,
+    "url": "https://doi.org/10.48550/arXiv.2610.34554",
+    "keywords": [],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-10"
+  },
+  {
+    "id": "7dc18e1f-011c-448e-ad0f-7a02b7d65385",
+    "title": "Controlled Mosaicking of ShadowCam Imagery for Lunar South Pole Mapping via Precise Cross-Modality Registration",
+    "authors": "Zhen Ye, Qiong-Hua You, Ying-Ying Zhou et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/LGRS.2026.3743630",
+    "keywords": [],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-10"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -5589,6 +5613,75 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-12-07"
+  },
+  {
+    "id": "18e6ee6c-0af0-4c79-915f-fb380eb89000",
+    "title": "An investigation of Lunar dust simulant adhesion using a centrifuge system under high vacuum and VUV irradiation conditions",
+    "authors": "Alice Suarez Kahan, Jean-Charles Matéo‐Vélez, Emmanuel Porcheron et al.",
+    "year": 2025,
+    "url": "https://doi.org/10.1088/1757-899x/1328/1/012007",
+    "keywords": [
+      "lunar dust simulant",
+      "dust adhesion",
+      "electrostatic charging",
+      "vacuum ultraviolet irradiation",
+      "centrifuge testing",
+      "adhesion force measurement"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-10"
+  },
+  {
+    "id": "b700c014-cf79-4dfd-aa51-0fe3152a5ddf",
+    "title": "Metabolomics study of extremophilic archaea exposed to Mars-like conditions and exploration of otherness through art-science collaboration",
+    "authors": "Sebastian V. Gfellner",
+    "year": 2025,
+    "url": "https://doi.org/10.70675/b2ff7ed7z134ez45f2z89f6z3accb38c468e",
+    "keywords": [
+      "extremophilic archaea",
+      "Mars analog",
+      "organic compound extraction",
+      "pyrite",
+      "Martian basalts",
+      "UV exposure",
+      "thermal stress (biology)",
+      "quinones",
+      "molecular alterations",
+      "astrobiology",
+      "art-science collaboration",
+      "otherness"
+    ],
+    "simulants": [],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-10"
+  },
+  {
+    "id": "5a604c51-d0fc-45f9-8978-5a73eb681c6a",
+    "title": "Collection and In Situ Analyses of Regolith Samples by the Mars 2020 Rover: Implications for Their Formation and Alteration History",
+    "authors": "Elisabeth M. Hausrath, R. Sullivan, Yulia S. GOREVA et al.",
+    "year": 2025,
+    "url": "https://doi.org/10.1029/2023je008046",
+    "keywords": [
+      "Mars 2020 Perseverance rover",
+      "Martian regolith",
+      "lithic fragments",
+      "olivine",
+      "megaripples",
+      "PIXL",
+      "in situ X-ray fluorescence",
+      "aqueous alteration",
+      "habitable environments",
+      "biosignatures",
+      "grain size",
+      "dust grains"
+    ],
+    "simulants": [],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-10"
   },
   {
     "id": "2dca0802-01f9-4716-b82a-a6aab4ea4efb",
