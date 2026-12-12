@@ -5728,6 +5728,54 @@
     "added_at": "2026-12-10"
   },
   {
+    "id": "b7a39570-7255-498e-909f-e52f75010253",
+    "title": "Electron Yields of Lunar Regolith Simulant Layers",
+    "authors": "Christopher Vega, Matthew Robertson, Thomas Keaton et al.",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/tps.2025.3615913",
+    "keywords": [
+      "electron yield",
+      "lunar regolith",
+      "lunar regolith simulant",
+      "lunar dust",
+      "secondary electron emission",
+      "backscattered electrons",
+      "patch model",
+      "alumina",
+      "silica",
+      "graphitic carbon"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-12"
+  },
+  {
+    "id": "213b9b13-bc3b-4fa1-b001-d3400cfb00a0",
+    "title": "Regolith-supported biofabrication: 3D bioprinting of living, photosynthetically active structures using Lunar and Martian regolith simulants",
+    "authors": "Johannes Windisch, Richard Frank Richter, Kristina Beblo‐Vranesevic et al.",
+    "year": 2025,
+    "url": "https://doi.org/10.1088/1758-5090/ae1e32",
+    "keywords": [
+      "regolith simulants",
+      "lunar regolith",
+      "Martian regolith",
+      "3D bioprinting",
+      "bioinks",
+      "microalgae",
+      "Chlorella vulgaris",
+      "Buttiauxella",
+      "photosynthetic microalgae",
+      "in-situ resource utilization",
+      "space missions",
+      "desiccation resistance"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-12"
+  },
+  {
     "id": "2dca0802-01f9-4716-b82a-a6aab4ea4efb",
     "title": "Evaluation of a Laser-Dot Grid-Projection System for Lunar Lander Crater-Shape and Ejecta-Sheet Measurements",
     "authors": "Joshua M. Weisberger, P. Danehy, T. Fahringer et al.",
