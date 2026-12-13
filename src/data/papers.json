@@ -5776,6 +5776,25 @@
     "added_at": "2026-12-12"
   },
   {
+    "id": "025d81d6-e9dd-4f21-ad67-b6189f2d5dd6",
+    "title": "Performance analysis of a resistivity sensor for humidity on the LMS-1 lunar regolith simulant",
+    "authors": "MARCO PICCIN",
+    "year": 2025,
+    "url": "https://hdl.handle.net/20.500.12608/112361",
+    "keywords": [
+      "humidity sensing",
+      "lunar regolith simulant",
+      "sensor performance evaluation",
+      "lunar regolith"
+    ],
+    "simulants": [
+      "LMS-1"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-13"
+  },
+  {
     "id": "2dca0802-01f9-4716-b82a-a6aab4ea4efb",
     "title": "Evaluation of a Laser-Dot Grid-Projection System for Lunar Lander Crater-Shape and Ejecta-Sheet Measurements",
     "authors": "Joshua M. Weisberger, P. Danehy, T. Fahringer et al.",
@@ -13443,6 +13462,18 @@
     "added_at": "2026-06-24"
   },
   {
+    "id": "0359acf9-df83-4ecb-9869-38bca07b0a7e",
+    "title": "The OSIRIS-REx Visible and InfraRed Spectrometer (OVIRS): Spectral Maps of the Asteroid Bennu",
+    "authors": "D. Reuter, Amy A. Simon, J. Hair et al.",
+    "year": 2017,
+    "url": "https://doi.org/10.1007/s11214-018-0482-9",
+    "keywords": [],
+    "simulants": [],
+    "category": "asteroid",
+    "source": "auto-fetch",
+    "added_at": "2026-12-13"
+  },
+  {
     "id": "eebe59ad-6959-46fc-a619-958c98cad804",
     "title": "Simulating regolith ejecta due to gas impingement",
     "authors": "Chambers et al",
@@ -13971,6 +14002,18 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-11-19"
+  },
+  {
+    "id": "d5698ff0-d774-43e0-b9ac-cbc0378990b3",
+    "title": "A low density of 0.8 g cm-3 for the Trojan binary asteroid 617 Patroclus",
+    "authors": "F. Marchis, D. Hestroffer, P. Descamps et al.",
+    "year": 2006,
+    "url": "https://doi.org/10.1038/nature04350",
+    "keywords": [],
+    "simulants": [],
+    "category": "asteroid",
+    "source": "auto-fetch",
+    "added_at": "2026-12-13"
   },
   {
     "id": "ed149731-a162-4531-a6b5-a5f738af5c2f",
