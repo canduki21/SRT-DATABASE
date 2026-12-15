@@ -1,5 +1,17 @@
 [
   {
+    "id": "ad14f391-f568-4e92-a850-e8bd9ad8f618",
+    "title": "Material Development and Characterization of Ductile Lunar and Martian Regolith-Based Cementitious Composite",
+    "authors": "Matias Leon-Miquel, Nathan Denning, M. Velbel et al.",
+    "year": 2027,
+    "url": "https://doi.org/10.1061/jaeeez.aseng-7144",
+    "keywords": [],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-15"
+  },
+  {
     "id": "dac9f808-94e8-46e9-941e-fdc8370349fd",
     "title": "Defined Mars Media (DMM), a chemically defined simulant of the soluble macro- and micro-nutrients in Mars regolith for use in biological research",
     "authors": "H. Greene, U. Nattermann, D. A. Stork et al.",
@@ -5793,6 +5805,49 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-12-13"
+  },
+  {
+    "id": "e2587e59-9f84-45d9-951e-280af4a2f0ad",
+    "title": "The use of cyanobacteria of the genus Anabaena for \"In Situ Resources Utilization\" on Mars",
+    "authors": "DESIREE MARIA INSALATA",
+    "year": 2025,
+    "url": "https://hdl.handle.net/20.500.12608/110993",
+    "keywords": [
+      "Anabaena",
+      "cyanobacteria",
+      "in-situ resource utilization",
+      "Mars",
+      "space biotechnology"
+    ],
+    "simulants": [],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-15"
+  },
+  {
+    "id": "fa5ae734-145e-46e3-8453-5cd60c8ed762",
+    "title": "Additive Manufacturing of Lunar Regolith: A Review",
+    "authors": "Wucheng Sun, Fen Dang, Yan Zhou et al.",
+    "year": 2025,
+    "url": "https://doi.org/10.1016/j.amf.2025.200225",
+    "keywords": [
+      "lunar regolith",
+      "additive manufacturing",
+      "lunar in-situ resource utilization",
+      "lunar construction",
+      "material extrusion",
+      "binder jetting",
+      "powder bed fusion",
+      "directed energy deposition",
+      "lunar habitats",
+      "porosity",
+      "hybrid production systems",
+      "extraterrestrial construction"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-15"
   },
   {
     "id": "2dca0802-01f9-4716-b82a-a6aab4ea4efb",
