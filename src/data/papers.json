@@ -3079,6 +3079,77 @@
     "added_at": "2026-12-11"
   },
   {
+    "id": "bfffc543-80a1-4068-8c4b-51749157e64e",
+    "title": "Magnetic treatment of regolith for possible lunar construction materials applications",
+    "authors": "Janusz Kobaka, Jacek Katzer, Piotr Emanuel Srokosz et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.24425/ace.2026.6460",
+    "keywords": [
+      "lunar regolith",
+      "magnetic separation",
+      "lunar construction materials",
+      "lunar regolith simulant",
+      "iron content",
+      "ilmenite",
+      "pyroxene",
+      "olivine",
+      "radiation shielding",
+      "lunar habitats",
+      "lunar highlands",
+      "lunar maria"
+    ],
+    "simulants": [
+      "LHS-1",
+      "LMS-1",
+      "LSP-2"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-16"
+  },
+  {
+    "id": "e24d42af-5546-4a2a-bd1f-b24df1481607",
+    "title": "Identification of the critical angle of repose of cohesive granular materials by continuous heap measurements",
+    "authors": "Adam Kolusz, Alberto Gallina, Przemysław Młynarczyk",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.measurement.2026.122253",
+    "keywords": [
+      "angle of repose",
+      "cohesive granular materials",
+      "lunar regolith simulant",
+      "measurement uncertainty",
+      "multi-camera video analysis"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-16"
+  },
+  {
+    "id": "102ae618-1061-4bd2-a808-5ea5478b4077",
+    "title": "UV-Curable Regolith–Resin Composites for Sustainable Off-Earth Manufacturing",
+    "authors": "Yinong Chen, Yayue Pan, David Li",
+    "year": 2026,
+    "url": "https://doi.org/10.21872/annual2026_15601",
+    "keywords": [
+      "UV-curable polymers",
+      "in-situ resource utilization",
+      "lunar regolith",
+      "Martian regolith",
+      "radiation shielding",
+      "thermal insulation",
+      "extraterrestrial habitats",
+      "mechanical properties"
+    ],
+    "simulants": [
+      "LHS-1",
+      "MGS-1"
+    ],
+    "category": "multi",
+    "source": "auto-fetch",
+    "added_at": "2026-12-16"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
