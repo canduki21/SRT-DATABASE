@@ -3150,6 +3150,42 @@
     "added_at": "2026-12-16"
   },
   {
+    "id": "9170c7f8-b8da-4e8c-8118-5006db956868",
+    "title": "Dynamics of lunar regolith simulant mobilization induced by rover wheels under vacuum conditions",
+    "authors": "H. Kawamura, Tadashi Matsuura, N. Tanishima et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.56884/42ac7u00",
+    "keywords": [],
+    "simulants": [
+      "LHS-1"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-17"
+  },
+  {
+    "id": "f069c721-0857-4aed-87d5-f2d2f76bb4d6",
+    "title": "Mountains and Seas: Ceramic Fused Filament Fabrication (CF$^3$) of Lunar Regolith Mare and Highlands Simulant",
+    "authors": "Ralf Eickhoff, Louisa Besenbeck, Robin Turgut et al.",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.25256",
+    "keywords": [
+      "lunar regolith simulant",
+      "3D printing",
+      "in-situ resource utilization",
+      "lunar habitats",
+      "mechanical properties",
+      "Young's modulus",
+      "flexural strength",
+      "relative density",
+      "sintering"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-17"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
