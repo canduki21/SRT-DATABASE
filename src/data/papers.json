@@ -3186,6 +3186,76 @@
     "added_at": "2026-12-17"
   },
   {
+    "id": "cc7e17e1-6a2e-43ab-839a-9bedc82756c3",
+    "title": "Geotechnical Characterization and Correlations of BP-1, LHS-1E, CSM-LHT-1G, and RDW-LHT-1G-h Lunar Regolith Simulants",
+    "authors": "Beverly Kemmerer, Evan A. Bell, Elise Skirde et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.21203/rs.3.rs-11947860/v1",
+    "keywords": [
+      "lunar regolith simulant",
+      "geotechnical characterization",
+      "bulk density",
+      "unconfined compressive strength",
+      "relative density",
+      "empirical correlations",
+      "in-situ resource utilization",
+      "lunar surface operations",
+      "ground testing"
+    ],
+    "simulants": [
+      "LHS-1E"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-18"
+  },
+  {
+    "id": "577d2ecc-9b08-46ff-8014-9ddc1fc8b01c",
+    "title": "Mountains and Seas: Ceramic Fused Filament Fabrication (CF$^3$) of Lunar Regolith Mare and Highlands Simulant",
+    "authors": "Ralf Eickhoff, Louisa Besenbeck, Robin Turgut et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.48550/arxiv.2612.25256",
+    "keywords": [
+      "lunar regolith simulant",
+      "3D printing",
+      "in-situ resource utilization",
+      "lunar habitats",
+      "mechanical properties",
+      "Young's modulus",
+      "flexural strength",
+      "relative density",
+      "sintering"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-18"
+  },
+  {
+    "id": "ce345283-0224-4b28-9d0d-554f19749fa2",
+    "title": "Design and initial assessment of a self-contained vacuum-compatible rotating drum for regolith simulant characterisation",
+    "authors": "Marko Pratnekar, Vivek Garg, Christopher Ogunlesi et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/s44461-026-00030-x",
+    "keywords": [
+      "lunar regolith",
+      "granular materials",
+      "rotating drum",
+      "in-situ resource utilization",
+      "angle of repose",
+      "granular flow",
+      "vacuum environment",
+      "regolith simulants",
+      "free molecular flow",
+      "thermal pretreatment",
+      "granular rheology"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-18"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
