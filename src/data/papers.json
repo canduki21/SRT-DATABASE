@@ -3256,6 +3256,76 @@
     "added_at": "2026-12-18"
   },
   {
+    "id": "3a84dae4-214a-41fc-a1fa-a816595cd9ae",
+    "title": "Robotic Tamping Compaction of LHT-1G Lunar Simulants and Density Estimation via Pressure-Sinkage using the Planetary Automated Compaction Tool (PACT) capability of the Multifunctional End Effector for Construction, Acquisition, and Transfer (MEERCAT).",
+    "authors": "Evan A. Bell, Beverly Kemmerer, Aidan St. John et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.21203/rs.3.rs-11986647/v1",
+    "keywords": [
+      "lunar regolith simulant",
+      "robot end-effector",
+      "voice coil motor",
+      "relative density",
+      "lunar in-situ resource utilization",
+      "lunar construction",
+      "pocket penetrometer"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-24"
+  },
+  {
+    "id": "ab6c3103-ee36-40c9-8b83-2483e8d0c880",
+    "title": "Comprehensive Characterization of Eco Astronomy Inc.’s Martian Regolith Simulants for Astrobiological and Planetary Analog Studies",
+    "authors": "Kasuni Prarthana Rajapaksha",
+    "year": 2026,
+    "url": "https://doi.org/10.63119/jea17.2026",
+    "keywords": [
+      "Martian regolith simulant",
+      "mineralogical composition",
+      "mechanical properties",
+      "porosity",
+      "microbial survival",
+      "astrobiology",
+      "planetary analogs",
+      "Mars exploration"
+    ],
+    "simulants": [
+      "MGS-1",
+      "MMS-1",
+      "MMS-2"
+    ],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-24"
+  },
+  {
+    "id": "c7e6057e-95cf-4ee1-a290-2fa464e785bd",
+    "title": "A Theoretical Biopolymer Martian Regolith Composite for Enhanced Passive Radiation Shielding in Future Mars Habitats",
+    "authors": "Aral Atakan",
+    "year": 2026,
+    "url": "https://doi.org/10.21203/rs.3.rs-12202272/v1",
+    "keywords": [
+      "Martian regolith",
+      "biopolymer composites",
+      "polysaccharides",
+      "Mars habitats",
+      "galactic cosmic rays",
+      "secondary neutrons",
+      "neutron moderation",
+      "proton stopping power",
+      "removal cross section",
+      "regolith simulants",
+      "in-situ resource utilization",
+      "uronic acid"
+    ],
+    "simulants": [],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-24"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -12848,6 +12918,18 @@
     "added_at": "2026-11-14"
   },
   {
+    "id": "3de0b82f-5fce-4347-bc69-c79d6976a482",
+    "title": "Constraints on the Surface Materials of Ryugu from Spectral and Water Analysis of Experimentally-Heated CI Carbonaceous Chondrite",
+    "authors": "K. Amano, T. Nakamura, F. Usui et al.",
+    "year": 2020,
+    "url": "https://doi.org/10.46427/gold2020.47",
+    "keywords": [],
+    "simulants": [],
+    "category": "asteroid",
+    "source": "auto-fetch",
+    "added_at": "2026-12-24"
+  },
+  {
     "id": "b9ffae99-5803-4dbe-bbfa-3918e197b1e9",
     "title": "ROID Asteroid,,,,,,,Author,Year,Link,Keywords Mechanical properties of very weak carbonaceous asteroid analogues and response to hypervelocity impacts",
     "authors": "Avdellidou et al",
@@ -14478,6 +14560,18 @@
     "category": "martian",
     "source": "auto-fetch",
     "added_at": "2026-06-11"
+  },
+  {
+    "id": "08808b41-f4ad-4002-a7c8-2bd569e4a13d",
+    "title": "The fall, recovery, orbit, and composition of the Tagish Lake meteorite: a new type of carbonaceous chondrite.",
+    "authors": "P. Brown, A. Hildebrand, M. Zolensky et al.",
+    "year": 2000,
+    "url": "https://doi.org/10.1126/SCIENCE.290.5490.320",
+    "keywords": [],
+    "simulants": [],
+    "category": "asteroid",
+    "source": "auto-fetch",
+    "added_at": "2026-12-24"
   },
   {
     "id": "abb37c6c-17f6-4d9e-bcc0-1dabc9815d4b",
