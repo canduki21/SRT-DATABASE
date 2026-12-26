@@ -3326,6 +3326,26 @@
     "added_at": "2026-12-24"
   },
   {
+    "id": "7bbf9550-9b45-4b23-91cc-a6a658142930",
+    "title": "Zhurong rover reveals salt weathering-driven surface modification by transient brine activity on Mars",
+    "authors": "Xing Wu, Xiang Zhou, Jiannan Zhao et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.scib.2026.03.028",
+    "keywords": [
+      "salt weathering",
+      "Zhurong rover",
+      "Mars",
+      "deliquescence",
+      "electrostatic adhesion",
+      "wind erosion",
+      "biosignature preservation"
+    ],
+    "simulants": [],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-26"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -8315,6 +8335,29 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-12-08"
+  },
+  {
+    "id": "43348347-ad07-416d-a250-f18e54756e5d",
+    "title": "Микроволновый разряд в имитаторе лунной пыли с добавлением карбоната аммония для исследования предбиологического синтеза",
+    "authors": "Valentin D. Borzosekov, Victoria V. Gudkova, М. А. Зайцев et al.",
+    "year": 2024,
+    "url": "https://doi.org/10.83906/pjtf.2024.18.58629.19979",
+    "keywords": [
+      "microwave discharge",
+      "lunar dust simulant",
+      "ammonium carbonate",
+      "prebiotic synthesis",
+      "early Earth atmosphere",
+      "CN molecular bands",
+      "vibrational temperature",
+      "rotational temperature"
+    ],
+    "simulants": [
+      "LMS-1D"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-26"
   },
   {
     "id": "f5d363e1-e4a2-43de-aa87-b57d94f97790",
