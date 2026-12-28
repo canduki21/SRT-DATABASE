@@ -3346,6 +3346,119 @@
     "added_at": "2026-12-26"
   },
   {
+    "id": "a2fb01bd-ced7-4167-b6a9-434bfcc53089",
+    "title": "Simulating Breccia Formation: Hypervelocity Impacts on Lunar Regolith",
+    "authors": "Jacob Yates, Sidney Davis, Jacob Rogers et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1130/abs/2026am-15772",
+    "keywords": [
+      "hypervelocity impact",
+      "lunar regolith",
+      "meteorite impact",
+      "shock metamorphism",
+      "lunar highlands",
+      "impact ejecta"
+    ],
+    "simulants": [
+      "LHS-1"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-28"
+  },
+  {
+    "id": "b8c0fbcd-7fc6-4942-bf22-4e51d773e6bf",
+    "title": "Lunar industrial ecology as the core of a sustainable industrial capacity on the moon",
+    "authors": "Alex A. Ellery",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.cherd.2026.09.019",
+    "keywords": [
+      "lunar resources",
+      "3D printing",
+      "aluminum production",
+      "hydrochloric acid leaching",
+      "molten salt electrolysis",
+      "asteroid resources",
+      "spacecraft subsystems",
+      "in-situ resource utilization"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-28"
+  },
+  {
+    "id": "4ad4e4d9-f7ce-442d-9ba1-f8e62a10d00e",
+    "title": "Advancements to the Moon: Lunar mare regolith filled polybenzoxazine",
+    "authors": "Koki Weng, Maria Laura Salum, Pablo Froimowicz et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.matdes.2026.117924",
+    "keywords": [
+      "lunar regolith",
+      "polybenzoxazine",
+      "lunar surface exploration",
+      "lunar construction materials",
+      "polymer matrix composites"
+    ],
+    "simulants": [
+      "LMS-1"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-28"
+  },
+  {
+    "id": "3ab8a29c-2460-4912-8b8f-5243119274be",
+    "title": "Modular Construction for Lunar Infrastructure Using Fibre-Reinforced Composites",
+    "authors": "Linda Débora Cortés Satizábal, Deniz Yesilyurt, Kira Heins et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/engproc2026133172",
+    "keywords": [
+      "lunar infrastructure",
+      "modular construction",
+      "fiber-reinforced composites",
+      "lunar regolith",
+      "regolith simulants",
+      "prefabricated building components",
+      "in-situ resource utilization",
+      "tensile strength",
+      "bearing capacity",
+      "lunar settlement",
+      "textile reinforced concrete"
+    ],
+    "simulants": [
+      "LHS-1"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-28"
+  },
+  {
+    "id": "f3a3df74-1586-4b0b-8cec-19887b72822d",
+    "title": "Dataset of PETER PFC experiment conducted in lunar gravity during parabolic flight campaign",
+    "authors": "Karol Seweryn, Arkadiusz Tkacz, Konrad Rutkowski et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.18150/5xu5ya",
+    "keywords": [
+      "lunar regolith simulant",
+      "reduced gravity",
+      "parabolic flight",
+      "lunar excavation",
+      "blade cutting",
+      "angle of repose",
+      "granular material mechanics",
+      "geotechnical properties",
+      "in-situ resource utilization",
+      "video recording"
+    ],
+    "simulants": [
+      "LHS-1D"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-28"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -11596,6 +11709,34 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-11-25"
+  },
+  {
+    "id": "8d557410-b7a8-4fdc-9c66-1a9c42114994",
+    "title": "In-Situ Resource Utilization on the Moon: Is Printing with the Lunar Regolith Possible?",
+    "authors": "Karlie Brooke Nixon",
+    "year": 2022,
+    "url": "https://hdl.handle.net/1969.1/197726",
+    "keywords": [
+      "in-situ resource utilization",
+      "lunar regolith",
+      "3D printing",
+      "laser powder bed fusion",
+      "lunar regolith simulant",
+      "JSC-1A",
+      "radiography",
+      "surface roughness",
+      "isotropy",
+      "lunar base",
+      "Shackleton crater",
+      "cost analysis"
+    ],
+    "simulants": [
+      "LHS-1",
+      "LMS-1"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-28"
   },
   {
     "id": "5c6e6a16-0c85-4cee-820a-f6bbebc6c330",
