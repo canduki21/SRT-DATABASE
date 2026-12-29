@@ -3459,6 +3459,18 @@
     "added_at": "2026-12-28"
   },
   {
+    "id": "62dc853e-2870-45eb-9aff-5007a042ca5f",
+    "title": "Emirates Lunar Simulant: A High-Fidelity Geochemical Lunar Simulant Derived from the Semail Ophiolite, United Arab Emirates",
+    "authors": "Vigneshwaran Krishnamoorthi, D. Atri, Noora AlMarei et al.",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.09550",
+    "keywords": [],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-29"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
