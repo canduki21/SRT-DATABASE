@@ -3471,6 +3471,67 @@
     "added_at": "2026-12-29"
   },
   {
+    "id": "6f501a3e-86cb-4ca8-a221-b489317cf59a",
+    "title": "Simulation experiments on deposition of LMS-1D regolith particles on the surface of solar panels in gyrotron discharge",
+    "authors": "A. S. Sokolov, Vladimir D. Stepakhin, T.E. Gayanova et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.83906/s3034508126050059",
+    "keywords": [
+      "lunar regolith",
+      "lunar dust",
+      "solar panels",
+      "dusty plasma",
+      "gyrotron radiation",
+      "charged particles",
+      "solar panel efficiency",
+      "space radiation effects"
+    ],
+    "simulants": [
+      "LMS-1D"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-30"
+  },
+  {
+    "id": "c7499dc5-a624-42b8-97db-5ea97eba5353",
+    "title": "Hummocky, angular, and mottled stones from asteroid (101955) Bennu: Records of variable fluid–rock interactions on an asteroid parent body",
+    "authors": "D. Lauretta, H. Connolly, S. Russell et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.1111/maps.70252",
+    "keywords": [],
+    "simulants": [],
+    "category": "asteroid",
+    "source": "auto-fetch",
+    "added_at": "2026-12-30"
+  },
+  {
+    "id": "8aa1e466-5f97-4478-981e-c397dfb3db47",
+    "title": "Chondrule fragments in particles from the carbonaceous asteroid (101955) Bennu",
+    "authors": "K. Thomas-Keprta, Loan Le, S. Clemett et al.",
+    "year": 2026,
+    "url": "https://doi.org/10.21203/rs.3.rs-8896456/v1",
+    "keywords": [],
+    "simulants": [],
+    "category": "asteroid",
+    "source": "auto-fetch",
+    "added_at": "2026-12-30"
+  },
+  {
+    "id": "f21dad6c-07ba-4052-8b87-12c5bea50366",
+    "title": "In Situ\n Resource Utilization for Agriculture on Mars: Quantifying the Effects of Black Soldier Fly Frass Amendment on Pea Growth in Martian Regolith Simulant",
+    "authors": "J. E. Mendoza, N. Lemke, J. Tomberlin",
+    "year": 2026,
+    "url": "https://doi.org/10.1177/21680256261504179",
+    "keywords": [],
+    "simulants": [
+      "MMS-1"
+    ],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2026-12-30"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -8483,6 +8544,44 @@
     "category": "lunar",
     "source": "auto-fetch",
     "added_at": "2026-12-26"
+  },
+  {
+    "id": "3e87b5ce-73e1-4d72-a701-5625a4ddf52a",
+    "title": "Microwave discharge in the lunar dust simulant with the addition of ammonium carbonate for studying prebiological synthesis",
+    "authors": "Valentin D. Borzosekov, Victoria V. Gudkova, М. А. Зайцев et al.",
+    "year": 2024,
+    "url": "https://doi.org/10.83906/tpl.2024.09.59163.19979",
+    "keywords": [
+      "microwave discharge",
+      "lunar dust simulant",
+      "ammonium carbonate",
+      "early Earth atmosphere",
+      "CN molecular bands"
+    ],
+    "simulants": [
+      "LMS-1D"
+    ],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-30"
+  },
+  {
+    "id": "69fbe1e3-2995-4b95-a045-3a3b552ab8a7",
+    "title": "Development of icy regolith simulant for lunar permanently shadowed regions",
+    "authors": "Kārlis Šļumba, Hannah Sargeant, Daniel T. Britt",
+    "year": 2024,
+    "url": "https://doi.org/10.1016/j.asr.2024.01.014",
+    "keywords": [
+      "lunar poles",
+      "water ice",
+      "lunar regolith",
+      "porosity",
+      "dehydration"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2026-12-30"
   },
   {
     "id": "f5d363e1-e4a2-43de-aa87-b57d94f97790",
