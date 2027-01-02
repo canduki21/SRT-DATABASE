@@ -3532,6 +3532,28 @@
     "added_at": "2026-12-30"
   },
   {
+    "id": "3d53ba9b-66dc-4974-a66d-d34324e1ae9b",
+    "title": "Biopolymers can be used for consolidation of lunar and Martian regoliths",
+    "authors": "Nitin Gupta, Aloke Kumar, Koushik Viswanathan",
+    "year": 2026,
+    "url": "https://doi.org/10.1016/j.actaastro.2026.03.042",
+    "keywords": [
+      "biopolymer binders",
+      "lunar regolith",
+      "Martian regolith",
+      "regolith simulants",
+      "in-situ resource utilization",
+      "compressive strength",
+      "tensile strength",
+      "extraterrestrial habitats",
+      "load-bearing structures"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2027-01-02"
+  },
+  {
     "id": "04462f63-c408-481f-a6c8-ece438b5ad46",
     "title": "Shallow Subsurface Water at the Base of Europa's Double Ridges",
     "authors": "G. Steinbrügge, G. Patterson",
@@ -12616,6 +12638,25 @@
     "added_at": "2027-01-01"
   },
   {
+    "id": "c0e06c9d-2d7a-4296-be0f-246a969a57b1",
+    "title": "In Situ Resources from Water-Rock Interactions for Human Exploration of Mars",
+    "authors": "Christopher T. Adcock, Elisabeth M. Hausrath, E. B. Rampe et al.",
+    "year": 2021,
+    "url": "https://www.hou.usra.edu/meetings/lpsc2021/pdf/1665.pdf",
+    "keywords": [
+      "in-situ resource utilization",
+      "water-rock interaction",
+      "Mars exploration",
+      "water extraction",
+      "Martian regolith",
+      "human spaceflight"
+    ],
+    "simulants": [],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2027-01-02"
+  },
+  {
     "id": "2152e875-a145-4ad5-b00f-7410632ffa39",
     "title": "METZGER, CARBONACEOUS CHONDRITE\" Very weak carbonaceous asteroid simulants I: Mechanical properties and response to hypervelocity impacts",
     "authors": "Avdellidou et al",
@@ -13235,6 +13276,43 @@
     "category": "asteroid",
     "source": "auto-fetch",
     "added_at": "2026-12-24"
+  },
+  {
+    "id": "07d3f582-af89-4947-8e92-bfd3c4d776b2",
+    "title": "Microscopy of Mars Global Simulant MGS-1",
+    "authors": "Michael Anthony Velbel, Brian D. Wade, M. B. Widener et al.",
+    "year": 2020,
+    "url": "https://www.hou.usra.edu/meetings/lpsc2020/pdf/2749.pdf",
+    "keywords": [
+      "regolith simulants",
+      "Martian regolith",
+      "analog materials"
+    ],
+    "simulants": [
+      "MGS-1"
+    ],
+    "category": "martian",
+    "source": "auto-fetch",
+    "added_at": "2027-01-02"
+  },
+  {
+    "id": "d5d9da76-5bd5-4b6a-a570-cd1b1773044d",
+    "title": "Lunar and Martian Regolith Based Concrete as Building Blocks for Future Human Settlements",
+    "authors": "Marc Heemskerk, Wim van Westrenen, Bernard H. Foing",
+    "year": 2020,
+    "url": "https://www.hou.usra.edu/meetings/lpsc2020/pdf/2878.pdf",
+    "keywords": [
+      "lunar regolith",
+      "Martian regolith",
+      "in-situ resource utilization",
+      "building blocks",
+      "lunar base",
+      "3D printing"
+    ],
+    "simulants": [],
+    "category": "lunar",
+    "source": "auto-fetch",
+    "added_at": "2027-01-02"
   },
   {
     "id": "b9ffae99-5803-4dbe-bbfa-3918e197b1e9",
